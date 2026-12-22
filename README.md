@@ -1,12 +1,12 @@
-# freight-overpay-checklist
+# freight-overpay-quickcheck
 
-> Freight Overpay Check — an Agent skill package compliant with the `SKILL.md` specification.
+> Freight Overpay Quickcheck — an Agent skill package compliant with the `SKILL.md` specification.
 
-Enter your shipment fields; get a freight self-check: line verification, overpay flags, waybill-fill check, mode comparison and reconciliation table. Free version, no booking and no customs conclusion.
+Paste waybill number, carrier, mode, chargeable weight, rate and surcharges; get line-by-line overpay flags, waybill-fill gaps, mode comparison and a reconciliation table. Free version, no booking and no customs conclusion.
 
 ## What this skill does
 
-Enter your shipment fields; get a freight self-check: line verification, overpay flags, waybill-fill check, mode comparison and reconciliation table. Free version, no booking and no customs conclusion.
+Paste waybill number, carrier, mode, chargeable weight, rate and surcharges; get line-by-line overpay flags, waybill-fill gaps, mode comparison and a reconciliation table. Free version, no booking and no customs conclusion.
 
 ## Usage
 
